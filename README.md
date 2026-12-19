@@ -20,19 +20,20 @@ This also includes alternate numbers, which can be typed with Arabic numerals! F
 ٨ - 8
 ٩ - 9
 ٠ - 0
-There are several emojis in the font. Find the emojies in the Discord server Font Updates Announcements to find them.
+There are several emojis in the font. Find the emojis in the Discord server Font Updates Announcements to find them.
+Plus this font has different glyphs for other languages but not all.
 
 FOR THE FOUNDATION REVAMPED:
-This font has 3 variants.
+This font has 4 variants.
 
-Use NG emoji for the Namegames Icon & use the white question and exclamation for the new version of the marks.
+Use NG emoji for the Namegames Icon & use the white question and exclamation for the new version of the marks Variant 4 will have it originally.
 
 FOR PARADOX REVAMPED:
-This font has 2 variants. Variant 1 by Darkovard and Variant 2 by Mark.
+This font has 3 variants. Variant 1 by Darkovard and Variant 2 by Mark and Variant 3 by Darkovard & Ethan.
 
 You can use mathematical triangle text (NOT DELTA ICON. PLEASE BE AWARE OF THIS.) for the logo. Use white exclamation & question mark for the new marks.
 
-FOR THE LOST FLOPRS REMAKE:
+FOR THE LOST FLOORS REVAMPED:
 This font has no numbers or special characters with no special logo.
 
 THANK YOU FOR USING THIS FONT.
