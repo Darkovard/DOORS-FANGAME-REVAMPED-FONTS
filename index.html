@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="A open source diacritical Latin font developed by Darkovard and Ethan_DOORSnFNFFan.">
+	<meta property="og:image" content="https://raw.githubusercontent.com/Darkovard/DOORS-FANGAME-REVAMPED-FONTS/main/images/specimen.png">
+	<meta property="og:image:width" content="1920">
+	<meta property="og:image:height" content="1080">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image:alt" content="DOORS Regular (ZhongWeiYuanFang) type specimen">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://raw.githubusercontent.com/doorswiki/font/main/assets/specimen.png">
+	<title>DOORS Regular | DOORS Wiki</title>
+	<link rel="icon" href="assets/interact-icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)"/>
+	<link rel="icon" href="assets/interact-icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)"/>
+	<link rel="preload" href="fonts/ZhongWeiYuanFang-Regular.woff2" as="font" type="font/woff2" crossorigin/>
+	<link rel="preconnect" href="https://fonts.googleapis.com"/>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+	<link rel="canonical" href="https://font.doorsgame.wiki"/>
+	<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Work+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+
+	<script id="discord:component-embed" type="application/json">
+	{
+		"component": {
+			"type": 17,
+			"components": [
+				{
+					"type": 10,
+					"content": "## DOORS Regular (ZhongWeiYuanFang)\nAn open-source multilingual font by the [Chinese DOORS Wiki](<https://zh.doorsgame.wiki>), with Chinese, Japanese, Latin, Polish, symbols, and custom DOORS emoji glyphs."
+				},
+				{
+					"type": 12,
+					"items": [
+						{
+						"media": {
+							"url": "https://raw.githubusercontent.com/doorswiki/font/main/assets/specimen.png"
+						},
+						"description": "DOORS Regular (ZhongWeiYuanFang) type specimen"
+						}
+					]
+				},
+				{
+					"type": 1,
+					"components": [
+						{
+							"type": 2,
+							"style": 5,
+							"label": "View the repository",
+							"url": "https://github.com/doorswiki/font"
+						},
+						{
+							"type": 2,
+							"style": 5,
+							"label": "Latest releases",
+							"url": "https://github.com/doorswiki/font"
+						}
+					]
+				}
+			]
+		}
+	}
+	</script>
+
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="page-shell">
+		<a class="skip-link" href="#heroTitle" data-i18n="skipToContent">Skip to main content</a>
+		<header class="container site-header">
+			<a class="brand" href="#top" aria-label="DOORS Wiki home">
+				<picture>
+					<source srcset="assets/doors-wiki-zh-icon.webp" type="image/webp">
+					<img class="brand-icon" src="assets/doors-wiki-zh-icon.webp" alt="" width="64" height="64" fetchpriority="high">
+				</picture>
+			</a>
+			<div class="header-actions">
+				<a class="button button-primary" href="https://github.com/doorswiki/font/releases/latest" target="_blank" rel="noreferrer"><span data-i18n="installFont">Get the font</span><span class="button-arrow" aria-hidden="true">↓</span></a>
+				<div class="language-switcher" role="group" aria-label="Language selector">
+					<button class="active" type="button" data-language="en" aria-pressed="true">EN</button>
+					<button type="button" data-language="zh" aria-pressed="false">简</button>
+				</div>
+			</div>
+		</header>
+
+		<main id="top">
+			<section class="container hero">
+				<h1 id="heroTitle" tabindex="-1" data-i18n="heroTitle">The font for <span class="doors-font">DОоRS</span> players</h1>
+				<p class="hero-copy" data-i18n="heroCopy">An open-source multilingual font developed by DOORS Chinese Wiki.</p>
+				<div class="features">
+					<article class="feature"><h3 data-i18n="featureOneTitle">Multilingual coverage</h3><p data-i18n="featureOneCopy">Chinese, Japanese, Latin, Polish, punctuation, and symbols in one font.</p></article>
+					<article class="feature"><h3 data-i18n="featureTwoTitle">Game-minded</h3><p data-i18n="featureTwoCopy">Latin glyphs and the DOORS emoji set, merged for a familiar in-game feel.</p></article>
+					<article class="feature"><h3 data-i18n="featureThreeTitle">Open doors</h3><p data-i18n="featureThreeCopy">Free under SIL OFL 1.1 for videos, mods, wikis, design work, and commercial projects.</p></article>
+				</div>
+			</section>
+
+			<section class="container hero-specimen-container">
+				<img class="hero-specimen" src="assets/specimen.png" alt="DOORS Regular (ZhongWeiYuanFang) type specimen" width="900" loading="lazy" decoding="async">
+			</section>
+
+			<section class="section" id="preview">
+				<div class="container">
+					<div class="section-head"><h2 class="section-title" data-i18n="previewTitle">Try the font</h2></div>
+					<div class="preview-panel">
+						<div class="preview-output" id="previewOutput" data-mode="headline" data-align="center">
+							<p class="preview-text">Welcome to the DОоRS Wiki.
+欢迎来到 DОоRS 中文维基。</p>
+						</div>
+						<div class="preview-controls">
+							<div class="preview-tabs" role="group" aria-label="Preview sample">
+								<button class="preview-tab is-active" type="button" data-preview="headline" aria-pressed="true" data-i18n="previewHeadline">Headline</button>
+								<button class="preview-tab" type="button" data-preview="numbers" aria-pressed="false" data-i18n="previewNumbers">Numbers</button>
+								<button class="preview-tab" type="button" data-preview="body" aria-pressed="false" data-i18n="previewBody">Body</button>
+							</div>
+							<div class="preview-align" role="group" aria-label="Text alignment">
+								<button class="preview-align-button" type="button" data-align="left" aria-label="Align left" aria-pressed="false">
+									<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 4h14M2 8h9M2 12h14M2 16h9"/></svg>
+								</button>
+								<button class="preview-align-button is-active" type="button" data-align="center" aria-label="Center text" aria-pressed="true">
+									<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 4h14M4.5 8h9M2 12h14M4.5 16h9"/></svg>
+								</button>
+								<button class="preview-align-button" type="button" data-align="justify" aria-label="Justify text" aria-pressed="false">
+									<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 4h14M2 8h14M2 12h14M2 16h14"/></svg>
+								</button>
+							</div>
+							<button class="preview-reset-button" id="previewReset" type="button" hidden data-i18n="previewReset">🔁</button>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="section is-deferred" id="symbols">
+				<div class="container">
+					<div class="section-head"><h2 class="section-title" data-i18n="symbolsTitle">Symbols included</h2></div>
+					<div class="symbols" id="symbolMap" role="group" aria-label="DOORS symbols">
+						<div class="symbol-hole">
+							<div class="symbol-pill">
+								<span class="symbol-pill-icon" id="symbolPillIcon">🚪</span>
+								<span id="symbolPillLabel">DOORS symbols</span>
+								<span class="copy">
+									<button type="button" class="copy-button" command="--copy" commandfor="symbolPillIcon" aria-label="Copy symbol">
+										<svg class="icon-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V3.5A1.5 1.5 0 0 0 9 2H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg>
+										<svg class="icon-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+									</button>
+									<span class="copy-tip" role="status"></span>
+								</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="section is-deferred" id="charset">
+				<div class="container">
+					<div class="section-head">
+						<h2 class="section-title" data-i18n="charsetTitle">Character map</h2>
+						<p class="section-stat" id="charsetStat"></p>
+					</div>
+					<div class="charset">
+						<div class="charset-feature">
+							<p data-i18n="glyphCopy">The map comes from the shipped WOFF2 file. Click a glyph to see its codepoint, HTML entity, and CSS escape.</p>
+							<div class="glyph-focus" id="glyphFocus" aria-hidden="true">维</div>
+							<dl class="glyph-meta" aria-live="polite">
+								<div>
+									<dt data-i18n="metaName">Name</dt>
+									<dd>
+										<span id="glyphName">Unicode</span>
+										<span class="copy">
+											<button type="button" class="copy-button" command="--copy" commandfor="glyphFocus" aria-label="Copy character">
+												<svg class="icon-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V3.5A1.5 1.5 0 0 0 9 2H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg>
+												<svg class="icon-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+											</button>
+											<span class="copy-tip" role="status"></span>
+										</span>
+									</dd>
+								</div>
+								<div>
+									<dt data-i18n="metaCodepoint">Codepoint</dt>
+									<dd>
+										<span id="glyphCodepoint">U+7EF4</span>
+										<span class="copy">
+											<button type="button" class="copy-button" command="--copy" commandfor="glyphCodepoint" aria-label="Copy codepoint">
+												<svg class="icon-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V3.5A1.5 1.5 0 0 0 9 2H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg>
+												<svg class="icon-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+											</button>
+											<span class="copy-tip" role="status"></span>
+										</span>
+									</dd>
+								</div>
+								<div>
+									<dt data-i18n="metaHtml">HTML</dt>
+									<dd>
+										<span id="glyphHtml">&amp;#x7EF4;</span>
+										<span class="copy">
+											<button type="button" class="copy-button" command="--copy" commandfor="glyphHtml" aria-label="Copy HTML entity">
+												<svg class="icon-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V3.5A1.5 1.5 0 0 0 9 2H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg>
+												<svg class="icon-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+											</button>
+											<span class="copy-tip" role="status"></span>
+										</span>
+									</dd>
+								</div>
+								<div>
+									<dt data-i18n="metaCss">CSS</dt>
+									<dd>
+										<span id="glyphCss">\7EF4</span>
+										<span class="copy">
+											<button type="button" class="copy-button" command="--copy" commandfor="glyphCss" aria-label="Copy CSS escape">
+												<svg class="icon-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V3.5A1.5 1.5 0 0 0 9 2H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg>
+												<svg class="icon-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+											</button>
+											<span class="copy-tip" role="status"></span>
+										</span>
+									</dd>
+								</div>
+							</dl>
+						</div>
+						<div class="charset-panel">
+							<div class="charset-toolbar">
+								<input type="search" id="glyphSearch" placeholder="Search char, U+XXXX, or \XXXX…" aria-label="Search character, Unicode codepoint, or CSS escape">
+								<select id="glyphBlock" aria-label="Filter by Unicode block"></select>
+								<span class="charset-count" id="glyphCount"></span>
+							</div>
+							<div class="glyph-map" id="characterMap" role="group" aria-label="Complete character map"></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="section is-deferred" id="install">
+				<div class="container install-grid">
+					<div class="install-copy"><h2 data-i18n="installTitle">Install it</h2><p data-i18n="installCopy">Choose TTF or OTF for desktop apps. Use WOFF2 on the web. Install one desktop format only.</p><a class="button" href="https://github.com/doorswiki/font/releases/latest" target="_blank" rel="noreferrer"><span data-i18n="viewReleases">View releases</span><span class="button-arrow" aria-hidden="true">↗</span></a></div>
+					<div class="install-options">
+						<a class="install-option" href="https://github.com/doorswiki/font/releases/latest" target="_blank" rel="noreferrer"><span><strong>TTF</strong><span data-i18n="ttfInfo">Desktop · widest compatibility</span></span><span class="option-arrow" aria-hidden="true">↗</span></a>
+						<a class="install-option" href="https://github.com/doorswiki/font/releases/latest" target="_blank" rel="noreferrer"><span><strong>OTF</strong><span data-i18n="otfInfo">Desktop · compact publishing format</span></span><span class="option-arrow" aria-hidden="true">↗</span></a>
+						<a class="install-option" href="fonts/ZhongWeiYuanFang-Regular.woff2" download><span><strong>WOFF2</strong><span data-i18n="woffInfo">Web · ready to self-host</span></span><span class="option-arrow" aria-hidden="true">↓</span></a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="container site-footer">
+			<div class="footer-brand">
+				<div class="footer-wordmark">
+					<picture>
+						<source srcset="assets/doors-wiki-wordmark.webp" type="image/webp">
+						<img class="brand-wordmark" src="assets/doors-wiki-wordmark.png" alt="DOORS Wiki" width="120" height="54" loading="lazy" decoding="async">
+					</picture>
+				</div>
+				<p class="footer-subtitle">ZhongWeiYuanFang（中维圆方） combines Chinese and Japanese character sets with Latin and Polish glyphs, and DOORS emoji from DARKOVARD's DOORS (Revamped).</p>
+			</div>
+			<div class="footer-links">
+				<a href="https://doorsgame.wiki" target="_blank" rel="noreferrer" aria-label="DOORS Wiki">
+					<picture>
+						<source srcset="assets/doors-wiki-icon.webp" type="image/webp">
+						<img class="footer-link-icon" src="assets/doors-wiki-icon.webp" alt="" width="18" height="18" loading="lazy" decoding="async">
+					</picture>
+				</a>
+				<a href="https://zh.doorsgame.wiki" target="_blank" rel="noreferrer" aria-label="DOORS中文维基">
+					<picture>
+						<source srcset="assets/doors-wiki-zh-icon.webp" type="image/webp">
+						<img class="footer-link-icon" src="assets/doors-wiki-zh-icon.webp" alt="" width="18" height="18" loading="lazy" decoding="async">
+					</picture>
+				</a>
+				<a href="https://github.com/doorswiki/font" target="_blank" rel="noreferrer" aria-label="GitHub">
+					<img class="footer-link-icon" src="assets/github.svg" alt="" width="18" height="18" loading="lazy" decoding="async">
+				</a>
+				<a href="OFL.txt">
+					SIL OFL 1.1
+				</a>
+			</div>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
