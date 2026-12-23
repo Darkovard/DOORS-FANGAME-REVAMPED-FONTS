@@ -1,8 +1,9 @@
 @font-face {
-	font-family: "ZhongWeiYuanFang";
-	src: url("websitefontfiles/dr.woff2") format("woff2");
-	font-weight: normal;
-	font-display: swap;
+  font-family: "doorsfont";
+  src: url("https://cdn.jsdelivr.net/gh/Darkovard/DOORS-FANGAME-REVAMPED-FONTS@main/websitefontfiles/dr.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
