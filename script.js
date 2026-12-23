@@ -1,17 +1,17 @@
 const fontData = {
-	"total": 318,
+	"total": 833,
 	"blocks": 9,
 	"han": 0,
 	"groups": [
 		{ "name": "Basic Latin", "count": 95, "ranges": ["20-7E"] },
 		{ "name": "Latin-1 Supplement", "count": 96, "ranges": ["A0-FF"] },
-		{ "name": "Latin Extended-A", "count": 30, "ranges": ["100-103", "110-113", "11A-11B", "128-12B", "143-144", "147-148", "14C-14F", "152-153", "168-16D"] },
-		{ "name": "Latin Extended-B", "count": 23, "ranges": ["192", "1A0-1A1", "1AF-1B0", "1CD-1DC", "1F8-1F9"] },
-		{ "name": "IPA Extensions", "count": 2, "ranges": ["251", "261"] },
+		{ "name": "Latin Extended-A", "count": 128, "ranges": ["100-17F"] },
+		{ "name": "Latin Extended-B", "count": 208, "ranges": ["180-24F"] },
+		{ "name": "IPA Extensions", "count": 96, "ranges": ["250-2AF"] },
 		{ "name": "Cyrillic", "count": 4, "ranges": ["0412", "0414", "041E", "043E"] },
 		{ "name": "Arabic", "count": 10, "ranges": ["0660-0669"] },
-		{ "name": "General Punctuation", "count": 34, "ranges": ["2002-2003", "2010-2016", "2018-201A", "201C-201E", "2020-2022", "2025-2027", "2030", "2032-2033", "2035", "2039-203C", "2042", "2047-2049", "2051"] },
-		{ "name": "Number Forms", "count": 24, "ranges": ["2160-216B", "2170-217B"] }
+		{ "name": "General Punctuation", "count": 112, "ranges": ["2000-206F"] },
+		{ "name": "Number Forms", "count": 64, "ranges": ["2150-218F"] }
 	],
 	"symbols": ["🌀", "🌌", "🌙", "🌟", "🍃", "🎁", "🎒", "🎧", "🏃", "🏆", "👁", "👆", "👈", "👉", "👤", "👥", "💀", "💡", "💦", "💧", "💬", "💾", "📒", "📛", "🔁", "🔒", "🔥", "🔦", "😈", "🚪", "🚫", "🛒", "🛗", "🛠", "🛡", "🤚", "🤾", "🥸", "🧍", "🧎", "🧘", "🩹", "🪑", "🪙", "🪜", "🪦", "🪷", "🫠", "⚙", "⚠", "✅", "❔", "❤", "⭐", "✨", "◆", "○", "△", "□", "↗", "↘"]
 };
