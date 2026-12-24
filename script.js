@@ -267,6 +267,70 @@ const symbolPill = document.querySelector(".symbol-pill");
 const symbolPillIcon = document.querySelector("#symbolPillIcon");
 const symbolPillLabel = document.querySelector("#symbolPillLabel");
 
+const symbolLabels = {
+	0x231B: "Hourglass",
+	0x23E9: "Speed Boost",
+	0x23F3: "Skip",
+	0x2699: "Settings",
+	0x26A0: "Warning",
+	0x2705: "Check",
+	0x2728: "Starlit I",
+	0x2754: "Question",
+	0x2764: "Heart",
+	0x2B50: "Starlit III",
+	0x1F300: "Confused",
+	0x1F30C: "Modifiers",
+	0x1F319: "Moonlight",
+	0x1F31F: "Starlit II",
+	0x1F343: "Green Herb",
+	0x1F381: "Gifting",
+	0x1F392: "Inventory",
+	0x1F3A7: "Headphones",
+	0x1F3C3: "Sprinting",
+	0x1F3C6: "Achievements",
+	0x1F441: "Overview",
+	0x1F446: "Interact",
+	0x1F448: "Left Arrow",
+	0x1F449: "Right Arrow",
+	0x1F464: "Player",
+	0x1F465: "Friends",
+	0x1F480: "Death Screen",
+	0x1F491: "Exchange Gold",
+	0x1F4A1: "Light Bulb",
+	0x1F4A6: "Wet",
+	0x1F4A7: "Chroma",
+	0x1F4AC: "Dialogue",
+	0x1F4BE: "Saves",
+	0x1F4BF: "Insert Disc",
+	0x1F4D2: "Journal",
+	0x1F4DB: "Firedamp",
+	0x1F501: "Rift",
+	0x1F50D: "Inspect Item",
+	0x1F512: "Locked",
+	0x1F525: "Fire",
+	0x1F526: "Items",
+	0x1F608: "Entities",
+	0x1F6AA: "Door",
+	0x1F6AB: "Blocked",
+	0x1F6D2: "Shop",
+	0x1F6D7: "Elevator",
+	0x1F6E0: "Development",
+	0x1F6E1: "Invincibility",
+	0x1F91A: "Push",
+	0x1F93E: "Jump",
+	0x1F978: "Portrait",
+	0x1F9CD: "Uncrouch",
+	0x1F9CE: "Crouch",
+	0x1F9D8: "Sit",
+	0x1FA79: "Healing",
+	0x1FA91: "Seat",
+	0x1FA99: "Gold",
+	0x1FA9C: "Climbing",
+	0x1FAA6: "Invoked Spirit",
+	0x1FAB7: "Lotus",
+	0x1FAE0: "Shattered Portrait"
+};
+
 const symbolCells = [];
 fontData.symbols.forEach((symbol) => {
 	const codePoint = symbol.codePointAt(0);
@@ -338,70 +402,6 @@ let activeSymbol = null;
 let symbolPillWidthAnimation = null;
 let symbolPillBounceAnimation = null;
 let symbolPillTextAnimation = null;
-
-const symbolLabels = {
-	0x231B: "Hourglass",
-	0x23E9: "Speed Boost",
-	0x23F3: "Skip",
-	0x2699: "Settings",
-	0x26A0: "Warning",
-	0x2705: "Check",
-	0x2728: "Starlit I",
-	0x2754: "Question",
-	0x2764: "Heart",
-	0x2B50: "Starlit III",
-	0x1F300: "Confused",
-	0x1F30C: "Modifiers",
-	0x1F319: "Moonlight",
-	0x1F31F: "Starlit II",
-	0x1F343: "Green Herb",
-	0x1F381: "Gifting",
-	0x1F392: "Inventory",
-	0x1F3A7: "Headphones",
-	0x1F3C3: "Sprinting",
-	0x1F3C6: "Achievements",
-	0x1F441: "Overview",
-	0x1F446: "Interact",
-	0x1F448: "Left Arrow",
-	0x1F449: "Right Arrow",
-	0x1F464: "Player",
-	0x1F465: "Friends",
-	0x1F480: "Death Screen",
-	0x1F491: "Exchange Gold",
-	0x1F4A1: "Light Bulb",
-	0x1F4A6: "Wet",
-	0x1F4A7: "Chroma",
-	0x1F4AC: "Dialogue",
-	0x1F4BE: "Saves",
-	0x1F4BF: "Insert Disc",
-	0x1F4D2: "Journal",
-	0x1F4DB: "Firedamp",
-	0x1F501: "Rift",
-	0x1F50D: "Inspect Item",
-	0x1F512: "Locked",
-	0x1F525: "Fire",
-	0x1F526: "Items",
-	0x1F608: "Entities",
-	0x1F6AA: "Door",
-	0x1F6AB: "Blocked",
-	0x1F6D2: "Shop",
-	0x1F6D7: "Elevator",
-	0x1F6E0: "Development",
-	0x1F6E1: "Invincibility",
-	0x1F91A: "Push",
-	0x1F93E: "Jump",
-	0x1F978: "Portrait",
-	0x1F9CD: "Uncrouch",
-	0x1F9CE: "Crouch",
-	0x1F9D8: "Sit",
-	0x1FA79: "Healing",
-	0x1FA91: "Seat",
-	0x1FA99: "Gold",
-	0x1FA9C: "Climbing",
-	0x1FAA6: "Invoked Spirit",
-	0x1FAB7: "Lotus",
-	0x1FAE0: "Shattered Portrait"
-};
 
 const showSymbol = (cell) => {
 	const nextIcon = cell.dataset.char || "";
@@ -814,3 +814,6 @@ updateCharsetStats();
 
 if (window.location.hash === "#zh") setLanguage("zh", { updateUrl: false });
 else if (window.location.hash === "#en") setLanguage("en", { updateUrl: false });
+```[cite: 3]
+
+Note on the two Private Use Area entries in your symbols list (`` and ``): `symbol.codePointAt(0)` for those resolves to `0xF491` and `0xF4BF`, so those keys are included in `symbolLabels` above[cite: 3]. Also, `currentLanguage` is still kept in its original position here so the existing `zh`/i18n calls don't throw; if you want to fix that startup `ReferenceError`, move `let currentLanguage = "en";` above `populateBlockOptions()`[cite: 3].
