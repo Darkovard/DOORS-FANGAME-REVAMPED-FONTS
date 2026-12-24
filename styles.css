@@ -93,7 +93,7 @@ button {
 
 .page-shell {
 	overflow: hidden;
-	background: linear-gradient(rgba(22, 15, 12, .93), rgba(22, 15, 12, .96)), url("website-assets/wallpaper.webp") center / 500px auto, radial-gradient(circle at 85% 5%, rgba(200, 92, 59, .18), transparent 23rem), var(--ink);
+	background: linear-gradient(rgba(22, 15, 12, .93), rgba(22, 15, 12, .96)), url("website-assets/wallpaper.webp") center / 250px auto, radial-gradient(circle at 85% 5%, rgba(200, 92, 59, .18), transparent 23rem), var(--ink);
 }
 
 .container {
