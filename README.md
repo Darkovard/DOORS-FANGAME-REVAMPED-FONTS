@@ -1,4 +1,4 @@
-# DOORS FANGAME AND REVAMPED FONTS
+# DOORS & FANGAME REVAMPED FONTS
 <img src="website-assets/Doors%20Revamped%20Font%20Logo.png" alt="DOORS Revamped Font Logo" width="100%" />
 
 This font has DOORS itself with 3 different fangames with another font.
