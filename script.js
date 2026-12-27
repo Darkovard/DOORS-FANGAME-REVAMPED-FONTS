@@ -13,7 +13,7 @@ const fontData = {
 		{ "name": "General Punctuation", "count": 112, "ranges": ["2000-206F"] },
 		{ "name": "Number Forms", "count": 64, "ranges": ["2150-218F"] }
 	],
-	"symbols": ["⌛", "⏩", "⏳", "⚙", "⚠", "✅", "✨", "❔", "❤", "⭐", "🌀", "🌌", "🌙", "🌟", "🍃", "🎁", "🎒", "🎧", "🏃", "🏆", "👁", "👆", "👈", "👉", "👤", "👥", "💀", "💑", "💡", "💦", "💧", "💬", "💾", "💿", "📒", "📛", "🔁", "🔒", "🔥", "🔦", "😈", "🚪", "🚫", "🛒", "🛗", "🛠", "🛡", "🤚", "🤾", "🥸", "🧍", "🧎", "🧘", "🩹", "🪑", "🪙", "🪜", "🪦", "🪷", "🫠"]
+	"symbols": ["⌛", "⏎", "⏩", "⏳", "⚙", "⚠", "✅", "✨", "❔", "❤", "⭐", "🌀", "🌌", "🌙", "🌟", "🍃", "🎁", "🎉", "🎒", "🎟", "🎧", "🏃", "🏆", "👁", "👆", "👈", "👉", "👤", "👥", "💀", "💑", "💡", "💦", "💧", "💬", "💾", "💿", "📈", "📒", "📛", "🔁", "🔒", "🔥", "🔦", "😈", "🚪", "🚫", "🛒", "🛗", "🛠", "🛡", "🤚", "🤾", "🥸", "🧍", "🧎", "🧘", "🩹", "🪑", "🪙", "🪜", "🪦", "🪷", "🫠"]
 };
 
 const characterMap = document.querySelector("#characterMap");
@@ -269,6 +269,7 @@ const symbolPillLabel = document.querySelector("#symbolPillLabel");
 
 const symbolLabels = {
 	0x231B: "Hourglass",
+	0x23CE: "Entrance/Exit",
 	0x23E9: "Speed Boost",
 	0x23F3: "Skip",
 	0x2699: "Settings",
@@ -284,7 +285,9 @@ const symbolLabels = {
 	0x1F31F: "Starlight II",
 	0x1F343: "Green Herb",
 	0x1F381: "Gifting",
+	0x1F389: "Events",
 	0x1F392: "Inventory",
+	0X1F39F: "Codes",
 	0x1F3A7: "Headphone",
 	0x1F3C3: "Sprinting",
 	0x1F3C6: "Achievements",
@@ -302,6 +305,7 @@ const symbolLabels = {
 	0x1F4AC: "Dialogue",
 	0x1F4BE: "Saves",
 	0x1F4BF: "Insert Disc",
+	0x1F4C8: "Floors",
 	0x1F4D2: "Journal",
 	0x1F4DB: "Firedamp",
 	0x1F501: "Rift",
